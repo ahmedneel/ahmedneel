@@ -6,16 +6,16 @@ I have over 20 years of experience across IT infrastructure, cloud environments,
 
 ## Projects
 
-**Angular vacation rental website** (in development since November 2026)
+**[Vacation rental web app (Angular)](https://github.com/ahmedneel/vacation-rental-angular-app)** (in development; I joined the project in November 2026)
 
-I took over an Angular 14 project for a US vacation rental company, and I lead its rebuild using AI-assisted development.
+I took over an existing Angular 14 app for a US vacation rental company, and I lead the work on it using AI-assisted development.
 
-1. **Structure:** planned and rebuilt the project's structure
-2. **Upgrade:** moved from Angular 14 to 22, now on Node.js 24
-3. **Front end:** custom design and development
-4. **Admin panel:** built for managing the site
-5. **In progress:** back end and analytics
-6. **Next:** guest features
+1. **Structure:** reorganized how the project is built
+2. **Front end:** changed the style and the front-end features
+3. **Admin panel:** developed the panel for managing the site
+4. **Back end:** contributed to features and a redesign, with more still to come
+5. **Now:** upgrading from Angular 14 to 22, together with Node.js 24
+6. **Next:** analytics and guest features
 
 I've also worked on the company's online store. The code for both is private.
 
