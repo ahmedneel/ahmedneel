@@ -6,7 +6,7 @@ I have over 20 years of experience across IT infrastructure, cloud environments,
 
 ## Projects
 
-**Vacation Rental Booking System with Angular** (in development; I joined the project in November 2026)
+**[Vacation Rental Booking System with Angular](https://github.com/ahmedneel/vacation-rental-booking-system-angular)** (in development; I joined the project in November 2026)
 
 I took over an existing Angular 14 app for a US vacation rental company, and I lead the work on it using AI-assisted development.
 
