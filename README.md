@@ -6,9 +6,22 @@ I have over 20 years of experience across IT infrastructure, cloud environments,
 
 ## Projects
 
-**A vacation rentals platform and an online store**
+**Angular vacation rental website** (in development since November 2026)
 
-Web projects I've worked on as Project Manager for a US vacation rental company. I've managed its Angular projects through upgrades from version 14 to 22, now on Node.js 24. The code is private.
+I took over an Angular 14 project for a US vacation rental company, and I lead its rebuild using AI-assisted development.
+
+1. **Structure:** planned and rebuilt the project's structure
+2. **Upgrade:** moved from Angular 14 to 22, now on Node.js 24
+3. **Front end:** custom design and development
+4. **Admin panel:** built for managing the site
+5. **In progress:** back end and analytics
+6. **Next:** guest features
+
+I've also worked on the company's online store. The code for both is private.
+
+**Real estate portfolio website**
+
+A portfolio website for a real estate broker, developed with AI.
 
 **My own websites, developed with AI**
 
@@ -17,7 +30,7 @@ Web projects I've worked on as Project Manager for a US vacation rental company.
 - [Smart Life Picks](https://smartlife-picks.com): product reviews and buying guides (WordPress)
 - Tranquillo Travel: stopover travel guides, built with Angular 22 and launching soon
 
-I choose what to build and direct the work. AI, mainly Claude Code, does much of the coding and writing. I'm learning more about AI-assisted development and want to do more of it.
+I direct the work on these projects. AI, mainly Claude Code, does much of the coding and writing. I'm learning more about AI-assisted development and want to do more of it.
 
 ## Experience
 
