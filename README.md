@@ -28,7 +28,7 @@ A portfolio website for a real estate broker, developed with AI.
 - [Smart Hosting Picks](https://smarthostingpicks.com): web hosting guides and comparisons (WordPress)
 - [Build Better Website](https://buildbetterwebsite.com): articles on building websites and apps (WordPress)
 - [Smart Life Picks](https://smartlife-picks.com): product reviews and buying guides (WordPress)
-- Tranquillo Travel: stopover travel guides, built with Angular 22 and launching soon
+- [Tranquillo Travel](https://tranquillotravel.com): stopover travel guides, built with Angular 22
 
 I direct the work on these projects. AI, mainly Claude Code, does much of the coding and writing. I'm learning more about AI-assisted development and want to do more of it.
 
