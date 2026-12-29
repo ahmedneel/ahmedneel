@@ -23,7 +23,7 @@ I've also worked on the company's online store. The code for both is private.
 
 A portfolio website for a real estate broker, developed with AI.
 
-**My own websites, developed with AI**
+**Other websites**
 
 - [Smart Hosting Picks](https://smarthostingpicks.com): web hosting guides and comparisons (WordPress)
 - [Build Better Website](https://buildbetterwebsite.com): articles on building websites and apps (WordPress)
