@@ -8,7 +8,7 @@ I have over 20 years of experience across IT infrastructure, cloud environments,
 
 **[Vacation Rental Booking System with Angular](https://github.com/ahmedneel/vacation-rental-booking-system-angular)** (in development; I joined the project in November 2026)
 
-I took over an existing Angular 14 app for a US vacation rental company, and I lead the work on it using AI-assisted development.
+I took over an existing Angular 14 app for a US vacation rental company, and I lead the work on it.
 
 1. **Structure:** reorganized how the project is built
 2. **Front end:** changed the style and the front-end features
@@ -28,7 +28,7 @@ The code for both projects is private.
 
 **Real estate portfolio website**
 
-A portfolio website for a real estate broker, developed with AI.
+A portfolio website for a real estate broker.
 
 **Other websites**
 
@@ -37,7 +37,7 @@ A portfolio website for a real estate broker, developed with AI.
 - [Smart Life Picks](https://smartlife-picks.com): product reviews and buying guides (WordPress)
 - [Tranquillo Travel](https://tranquillotravel.com): stopover travel guides, built with Angular 22
 
-I direct the work on these projects. AI does much of the coding and writing. I'm learning more about AI-assisted development and want to do more of it.
+I direct the work on these projects.
 
 ## Experience
 
