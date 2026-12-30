@@ -17,7 +17,7 @@ I took over an existing Angular 14 app for a US vacation rental company, and I l
 5. **Now:** upgrading from Angular 14 to 22, together with Node.js 24
 6. **Next:** analytics and guest features
 
-**Beach Vacation Online Store**
+**[Beach Vacation Online Store](https://github.com/ahmedneel/beach-vacation-online-store)**
 
 An Angular 14 online store for the same company.
 
