@@ -17,7 +17,14 @@ I took over an existing Angular 14 app for a US vacation rental company, and I l
 5. **Now:** upgrading from Angular 14 to 22, together with Node.js 24
 6. **Next:** analytics and guest features
 
-I've also worked on the company's online store. The code for both is private.
+**Beach Vacation Online Store**
+
+An Angular 14 online store for the same company.
+
+- **Front end:** extensive development, changes and upgrades
+- **Back end:** user registration, user validation and user list maintenance
+
+The code for both projects is private.
 
 **Real estate portfolio website**
 
@@ -30,7 +37,7 @@ A portfolio website for a real estate broker, developed with AI.
 - [Smart Life Picks](https://smartlife-picks.com): product reviews and buying guides (WordPress)
 - [Tranquillo Travel](https://tranquillotravel.com): stopover travel guides, built with Angular 22
 
-I direct the work on these projects. AI, mainly Claude Code, does much of the coding and writing. I'm learning more about AI-assisted development and want to do more of it.
+I direct the work on these projects. AI does much of the coding and writing. I'm learning more about AI-assisted development and want to do more of it.
 
 ## Experience
 
